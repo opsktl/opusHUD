@@ -17,7 +17,7 @@
 		"RightJustify"			"1"
 		"TextFont"				"FontRegular10"
 		"TextFont_minmode"		""
-		"TeamBlue"				"HUDBlueTeamSolid"
+		"TeamBlue"				"122 58 214 255"
 		"TeamRed"				"HUDRedTeamSolid"
 		"IconColor"				"White"
 		"LocalPlayerColor"		"Black"
