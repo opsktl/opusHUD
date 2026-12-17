@@ -104,6 +104,7 @@
 				{
 					"tall"			"43"
 					"fillcolor"		"HudBlack"
+					"alpha"			"120"
 				}
 			}
 
