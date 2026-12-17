@@ -17,7 +17,7 @@
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"DamageAccountValue"
-		"xpos"					"c-250"
+		"xpos"					"c-195"
 		"ypos"					"c90"
 		"zpos"					"2"
 		"wide"					"90"

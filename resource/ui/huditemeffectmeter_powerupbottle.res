@@ -4,7 +4,7 @@
 {
 	"HudItemEffectMeter"
 	{
-		"xpos"					"c150"
+		"xpos"					"c95"
 		"ypos"					"r68"
 	}
 

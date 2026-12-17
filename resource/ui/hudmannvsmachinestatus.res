@@ -47,7 +47,7 @@
 	{
 		"ControlName"		"CInWorldCurrencyStatus"
 		"fieldName"			"InWorldCurrencyPanel"
-		"xpos"				"c150"
+		"xpos"				"c95"
 		"ypos"				"r70"
 		"wide"				"110"
 		"tall"				"20"

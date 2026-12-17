@@ -4,7 +4,7 @@
 {
 	"HudItemEffectMeter"
 	{
-		"xpos"				"c-175"
+		"xpos"				"c-120"
 	}
 
 	"StreakIcon"
