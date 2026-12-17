@@ -277,14 +277,14 @@ Scheme
 		"DarkBrown"								"41 37 38 255"
 
 		"UpgradeDefaultFg"						"87 82 74 255"
-		"UpgradeDefaultBg"						"111 104 94 255"
+		"UpgradeDefaultBg"						"0 0 0 0"
 		"UpgradeArmedFg"						"122 58 214 255"
-		"UpgradeArmedBg"						"160 100 255 255"
+		"UpgradeArmedBg"						"0 0 0 0"
 		"UpgradeDepressedFg"					"132 68 224 255"
-		"UpgradeDepressedBg"					"186 128 255 255"
+		"UpgradeDepressedBg"					"0 0 0 0"
 		"UpgradeSelectedFg"						"132 68 224 255"
-		"UpgradeSelectedBg"						"186 128 255 255"
+		"UpgradeSelectedBg"						"0 0 0 0"
 		"UpgradeDisabledFg"						"64 59 52 255"
-		"UpgradeDisabledBg"						"79 77 68 255"
+		"UpgradeDisabledBg"						"0 0 0 0"
 	}
 }
