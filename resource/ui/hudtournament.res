@@ -280,8 +280,8 @@
 
 				if_mvm
 				{
-					"xpos"			"0"
-					"visible"		"1"
+					"xpos"			"9999"
+					"visible"		"0"
 				}
 			}
 

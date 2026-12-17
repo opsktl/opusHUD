@@ -578,6 +578,15 @@
 		"enabled"		"1"
 		"image"			"replay/thumbnails/ready_card"
 	}
+	"CardRedSoft"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"CardRedSoft"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/color_panel_red_soft"
+	}
 	"LeaderboardClassScout"
 	{
 		"ControlName"	"ImagePanel"
