@@ -1,2 +1,2 @@
-#base "../../../../cfg/flawhud/hud_ammo_style.txt"
+#base "../../../../cfg/opushud/hud_ammo_style.txt"
 #base "hudammoweapons_base.res"

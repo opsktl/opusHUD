@@ -1,5 +1,3 @@
-#base "../support.res"
-
 "resource/ui/statsummary_embedded.res"
 {
 	"TFStatsSummary"

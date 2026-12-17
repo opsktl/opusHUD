@@ -1,8 +1,8 @@
 hudanimations_manifest
 {
 	"file"	"scripts/hudanimations.txt"
-	"file"	"../../cfg/flawhud/hud_health_ammo.txt"
-	"file"	"../../cfg/flawhud/hud_uber_counter.txt"
+	"file"	"../../cfg/opushud/hud_health_ammo.txt"
+	"file"	"../../cfg/opushud/hud_uber_counter.txt"
 	"file"	"scripts/hudanimations_custom.txt"
 	"file"	"scripts/hudanimations_hitmarker.txt"
 	"file"	"scripts/hudanimations_health_ammo.txt"

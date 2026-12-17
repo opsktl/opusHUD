@@ -28,8 +28,8 @@
 		if_mvm
 		{
 			"ypos"						"0"
-			"team1_player_base_y"		"66"
-			"team2_player_base_y"		"66"
+			"team1_player_base_y"		"64"
+			"team2_player_base_y"		"64"
 			"team2_player_delta_x"		"52"
 		}
 
@@ -80,6 +80,11 @@
 			"color_ready"		"0 255 0 220"
 			"color_notready"	"Black"
 
+			if_mvm
+			{
+				"tall"		"43"
+			}
+
 			"PanelBG"
 			{
 				"ControlName"	"ImagePanel"
@@ -94,6 +99,12 @@
 				"visible"		"1"
 				"enabled"		"1"
 				"fillcolor"		"TransparentLightBlack"
+
+				if_mvm
+				{
+					"tall"			"43"
+					"fillcolor"		"HudBlack"
+				}
 			}
 
 			"playername"
@@ -112,6 +123,14 @@
 				"visible"		"1"
 				"labelText"		"%playername%"
 				"textAlignment"	"center"
+
+				if_mvm
+				{
+					"font"			"FontRegular9"
+					"xpos"			"2"
+					"ypos"			"30"
+					"wide"			"46"
+				}
 			}
 
 			"classimage"
@@ -130,7 +149,11 @@
 
 				if_mvm
 				{
-					"image"		"hud_connecting"
+					"image"			"hud_connecting"
+					"xpos"			"10"
+					"ypos"			"1"
+					"wide"			"30"
+					"tall"			"30"
 				}
 
 				if_competitive
@@ -160,7 +183,8 @@
 
 				if_mvm
 				{
-					"visible"		"1"
+					"xpos"			"9999"
+					"visible"		"0"
 				}
 
 				if_competitive
@@ -195,6 +219,11 @@
 				{
 					"xpos"			"9999"
 				}
+
+				if_mvm
+				{
+					"xpos"			"9999"
+				}
 			}
 
 			"ReadyBG"
@@ -220,7 +249,8 @@
 
 				if_mvm
 				{
-					"visible"			"1"
+					"xpos"			"9999"
+					"visible"		"0"
 				}
 
 				if_competitive
@@ -231,6 +261,25 @@
 				if_readymode
 				{
 					"visible"			"1"
+				}
+			}
+
+			"ReadyBarBG"
+			{
+				"ControlName"	"ImagePanel"
+				"fieldName"		"ReadyBarBG"
+				"xpos"			"0"
+				"ypos"			"40"
+				"zpos"			"3"
+				"wide"			"50"
+				"tall"			"3"
+				"visible"		"0"
+				"enabled"		"1"
+				"fillcolor"		"92 88 84 255"
+
+				if_mvm
+				{
+					"visible"		"1"
 				}
 			}
 
@@ -252,7 +301,15 @@
 
 				if_mvm
 				{
-					"visible"	"1"
+					"visible"		"1"
+					"image"			"white"
+					"fillcolor"		"94 200 72 255"
+					"drawcolor"		"94 200 72 255"
+					"xpos"			"0"
+					"ypos"			"40"
+					"zpos"			"5"
+					"wide"			"50"
+					"tall"			"3"
 				}
 
 				if_competitive
@@ -565,7 +622,7 @@
 		if_mvm
 		{
 			"font"				"FontBold14"
-			"ypos"				"105"
+			"ypos"				"110"
 		}
 	}
 

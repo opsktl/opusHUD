@@ -15,7 +15,7 @@
 		"chat_say_team"			"Zeg (TEAM):"
 		"chat_say_party"		"Zeg (PARTY) :"
 
-		// FlawHUD stuff
+		// opusHUD stuff
 		// resource/gamemenu.res
 		"FH_favorite_server"		"FAVORIETE SERVER"
 		"FH_refresh_hud"			"HERNIEUW HUD"

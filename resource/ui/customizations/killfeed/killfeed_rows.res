@@ -1,1 +1,1 @@
-#base "../../../../../../cfg/flawhud/hud_killfeed.txt"
+#base "../../../../../../cfg/opushud/hud_killfeed.txt"

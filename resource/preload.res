@@ -569,4 +569,166 @@
 		"enabled"		"1"
 		"image"			"replay/thumbnails/selbyen_pickup"
 	}
+	"LeaderboardClassScout"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassScout"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_scout"
+	}
+	"LeaderboardClassScoutDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassScoutDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_scout_d"
+	}
+	"LeaderboardClassSoldier"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassSoldier"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_soldier"
+	}
+	"LeaderboardClassSoldierDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassSoldierDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_soldier_d"
+	}
+	"LeaderboardClassPyro"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassPyro"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_pyro"
+	}
+	"LeaderboardClassPyroDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassPyroDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_pyro_d"
+	}
+	"LeaderboardClassDemo"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassDemo"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_demo"
+	}
+	"LeaderboardClassDemoDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassDemoDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_demo_d"
+	}
+	"LeaderboardClassHeavy"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassHeavy"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_heavy"
+	}
+	"LeaderboardClassHeavyDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassHeavyDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_heavy_d"
+	}
+	"LeaderboardClassEngineer"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassEngineer"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_engineer"
+	}
+	"LeaderboardClassEngineerDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassEngineerDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_engineer_d"
+	}
+	"LeaderboardClassMedic"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassMedic"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_medic"
+	}
+	"LeaderboardClassMedicDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassMedicDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_medic_d"
+	}
+	"LeaderboardClassSniper"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassSniper"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_sniper"
+	}
+	"LeaderboardClassSniperDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassSniperDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_sniper_d"
+	}
+	"LeaderboardClassSpy"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassSpy"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_spy"
+	}
+	"LeaderboardClassSpyDead"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"LeaderboardClassSpyDead"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/leaderboard_class_spy_d"
+	}
 }

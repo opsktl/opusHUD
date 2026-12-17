@@ -1,0 +1,11 @@
+"UnlitGeneric"
+{
+	"$baseTexture"		"vgui/replay/thumbnails/class_icons/leaderboard_class_heavy"
+	"$color2"			"[.1 .1 .3]"
+	"$alpha"			".5"
+	"$translucent"		"1"
+	"$vertexcolor"		"1"
+	"$no_fullbright"	"1"
+	"$ignorez"			"1"
+	"%keywords"			"tf"
+}

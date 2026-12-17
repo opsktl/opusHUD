@@ -1,1 +1,1 @@
-#base "../../../../../../cfg/flawhud/hud_crosshair_style.txt"
+#base "../../../../../../cfg/opushud/hud_crosshair_style.txt"
