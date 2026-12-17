@@ -102,9 +102,8 @@
 
 				if_mvm
 				{
-					"tall"			"43"
-					"fillcolor"		"HudBlack"
-					"alpha"			"120"
+					"xpos"			"9999"
+					"visible"		"0"
 				}
 			}
 
@@ -262,6 +261,27 @@
 				if_readymode
 				{
 					"visible"			"1"
+				}
+			}
+
+			"CardBG"
+			{
+				"ControlName"	"ImagePanel"
+				"fieldName"		"CardBG"
+				"xpos"			"9999"
+				"ypos"			"0"
+				"zpos"			"2"
+				"wide"			"50"
+				"tall"			"43"
+				"visible"		"0"
+				"enabled"		"1"
+				"mouseinputenabled"	"0"
+				"fillcolor"		"157 49 47 100"
+
+				if_mvm
+				{
+					"xpos"			"0"
+					"visible"		"1"
 				}
 			}
 
