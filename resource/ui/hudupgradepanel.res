@@ -102,7 +102,7 @@
 			"zpos"			"-1"
 			"wide"			"480"
 			"tall"			"2"
-			"bgcolor_override"	"TanLight"
+			"bgcolor_override"	"122 58 214 255"
 		}
 	
 		"PlayerUpgradeButton"
@@ -155,7 +155,7 @@
 			"zpos"			"-3"
 			"wide"			"74"
 			"tall"			"47"
-			"bgcolor_override"	"TanLight"
+			"bgcolor_override"	"122 58 214 255"
 		}
 
 		"MouseOverTabPanel"
@@ -182,7 +182,7 @@
 			"tall"			"47"
 			"visible"		"0"
 			"enabled"		"1"
-			"bgcolor_override"	"239 128 73 255"
+			"bgcolor_override"	"186 128 255 255"
 		}
 
 		"InactiveTabPanel1"
@@ -194,7 +194,7 @@
 			"zpos"			"-5"
 			"wide"			"70"
 			"tall"			"45"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"58 44 82 255"
 		}
 
 		"InactiveTabPanel2"
@@ -206,7 +206,7 @@
 			"zpos"			"-5"
 			"wide"			"70"
 			"tall"			"45"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"58 44 82 255"
 		}
 
 		"InactiveTabPanel3"
@@ -218,7 +218,7 @@
 			"zpos"			"-5"
 			"wide"			"70"
 			"tall"			"45"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"58 44 82 255"
 		}
 
 		"InactiveTabPanel4"
@@ -230,7 +230,7 @@
 			"zpos"			"-5"
 			"wide"			"70"
 			"tall"			"45"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"58 44 82 255"
 		}
 
 		"InactiveTabPanel5"
@@ -242,7 +242,7 @@
 			"zpos"			"-5"
 			"wide"			"70"
 			"tall"			"45"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"58 44 82 255"
 		}
 
 		"InactiveTabPanel6"
@@ -254,7 +254,7 @@
 			"zpos"			"-5"
 			"wide"			"70"
 			"tall"			"45"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"58 44 82 255"
 		}
 
 		"GreyedOutLabel"
@@ -397,6 +397,8 @@
 			"Command"		"cancel"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
+			"armedBgColor_override"	"122 58 214 255"
+			"depressedBgColor_override"	"92 40 180 255"
 		}
 
 		"CloseButton"
@@ -416,6 +418,8 @@
 			"Command"		"close"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
+			"armedBgColor_override"	"122 58 214 255"
+			"depressedBgColor_override"	"92 40 180 255"
 		}
 
 		"RespecButton"
@@ -433,6 +437,8 @@
 			"Command"		"respec"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
+			"armedBgColor_override"	"122 58 214 255"
+			"depressedBgColor_override"	"92 40 180 255"
 		}
 	}
 

@@ -278,12 +278,12 @@ Scheme
 
 		"UpgradeDefaultFg"						"87 82 74 255"
 		"UpgradeDefaultBg"						"111 104 94 255"
-		"UpgradeArmedFg"						"194 96 47 255"
-		"UpgradeArmedBg"						"239 128 73 255"
-		"UpgradeDepressedFg"					"204 106 57 255"
-		"UpgradeDepressedBg"					"249 138 83 255"
-		"UpgradeSelectedFg"						"204 106 57 255"
-		"UpgradeSelectedBg"						"249 138 83 255"
+		"UpgradeArmedFg"						"122 58 214 255"
+		"UpgradeArmedBg"						"160 100 255 255"
+		"UpgradeDepressedFg"					"132 68 224 255"
+		"UpgradeDepressedBg"					"186 128 255 255"
+		"UpgradeSelectedFg"						"132 68 224 255"
+		"UpgradeSelectedBg"						"186 128 255 255"
 		"UpgradeDisabledFg"						"64 59 52 255"
 		"UpgradeDisabledBg"						"79 77 68 255"
 	}
