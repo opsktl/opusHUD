@@ -1305,7 +1305,7 @@
 		"paintbackground"	"0"
 		"sound_depressed"	""
 		"textAlignment"		"east"
-		"sound_released"	"UI/homie.mp3"
+		"sound_released"	"UI/itemcrate_smash_rare.wav"
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"TanLight"
 		"depressedFgColor_override"	"TanLight"
