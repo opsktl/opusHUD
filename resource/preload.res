@@ -569,6 +569,15 @@
 		"enabled"		"1"
 		"image"			"replay/thumbnails/tour_eagle"
 	}
+	"ReadyCard"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"ReadyCard"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/ready_card"
+	}
 	"LeaderboardClassScout"
 	{
 		"ControlName"	"ImagePanel"
