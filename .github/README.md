@@ -2,12 +2,13 @@
 
 A dark custom HUD for Team Fortress 2, based on [FlawHUD](https://github.com/CriticalFlaw/flawhud) by [CriticalFlaw](https://github.com/CriticalFlaw).
 
-opusHUD is a modified version of FlawHUD 2026.0110. Almost all of the layout, artwork and customization system is the work of CriticalFlaw and the [FlawHUD contributors](https://github.com/CriticalFlaw/flawhud/wiki/Credits). This is an unofficial fork, so please do not report opusHUD problems to the FlawHUD author.
+opusHUD is a modified version of FlawHUD 2026.0110 with the later FlawHUD changes up to 23 October 2026 ([7bfa393](https://github.com/CriticalFlaw/flawhud/commit/7bfa393d)). Almost all of the layout, artwork and customization system is the work of CriticalFlaw and the [FlawHUD contributors](https://github.com/CriticalFlaw/flawhud/wiki/Credits). This is an unofficial fork, so please do not report opusHUD problems to the FlawHUD author.
 
 ## What is different from FlawHUD
 
 - Round yellow class icons on the scoreboard, using the game's own class artwork
 - Mann vs. Machine ready panels redesigned as cards, with a larger portrait and a bar that turns green when the player is ready
+- Custom hitsound and killsound
 - Link buttons to the FlawHUD pages and the supporters panel removed from the menus
 - Renamed to opusHUD, with its settings stored in `tf/cfg/opushud`
 

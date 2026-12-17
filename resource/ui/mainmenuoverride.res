@@ -1,6 +1,7 @@
 #base "../preload.res"
 #base "../links.res"
 #base "customizations/#customization_menu/hud_customization.res"
+#base "vguipreload.res"
 
 "resource/ui/mainmenuoverride.res"
 {
@@ -219,7 +220,7 @@
 		"tall"			"64"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/main_menu/main_menu_logo"
+		"image"			"../logo/new_tf2_logo"
 		"scaleImage"	"1"
 		"mouseinputenabled"	"0"
 	}
@@ -505,7 +506,8 @@
 			"paintborder"		"0"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
-			"armedFgColor_override"		"218 165 32 255"
+			"defaultFgColor_override"	"255 190 25 255"
+			"armedFgColor_override"		"202 153 27 255"
 		}
 	}
 
@@ -1291,10 +1293,10 @@
 		"font"				"FontRegular12"
 		"labelText"			"opusHUD v2026.0110"
 		"labelText_minmode"	"#FH_streamer_mode_active"
-		"xpos"				"rs1-5"
+		"xpos"				"f0"
 		"ypos"				"r13"
 		"zpos"				"1"
-		"wide"				"130"
+		"wide"				"f0"
 		"tall"				"10"
 		"autoResize"		"0"
 		"pinCorner"			"0"

@@ -147,6 +147,75 @@
 					"pin_corner_to_sibling"				"PIN_TOPLEFT"
 					"pin_to_sibling_corner"				"PIN_TOPRIGHT"
 				}
+				"Separator_2"
+				{
+					"controlName"						"EditablePanel"
+					"fieldName"							"Separator_2"
+					"xpos"								"0"
+					"ypos"								"8"
+					"zpos"								"0"
+					"wide"								"f40"
+					"tall"								"2"
+					"visible"							"1"
+					"enabled"							"1"
+					"proportionalToParent"				"1"
+					"paintBackground"					"1"
+					"PaintBackgroundType"				"3"
+					"BGColor_Override"					"Gray"
+
+					"pin_to_sibling"					"Reload_Button"
+					"pin_corner_to_sibling"				"PIN_TOPLEFT"
+					"pin_to_sibling_corner"				"PIN_BOTTOMLEFT"
+				}
+				"Warning_Icon"
+				{
+					"controlName"						"CExButton"
+					"fieldName"							"Warning_Icon"
+					"xpos"								"0"
+					"ypos"								"8"
+					"zpos"								"0"
+					"wide"								"30"
+					"tall"								"30"
+					"visible"							"1"
+					"enabled"							"1"
+					"proportionalToParent"				"1"
+					"labelText"							"k"
+					"font"								"MediumIcons"
+					"textAlignment"						"center"
+					"command"							""
+					"paintBackground"					"0"
+					
+					"DefaultFGColor_Override"			"255 190 25 255"
+					"ArmedFGColor_Override"				"202 153 27 255"
+					"DepressedFGColor_Override"			"202 153 27 255"
+
+					"pin_to_sibling"					"Separator_2"
+					"pin_corner_to_sibling"				"PIN_TOPLEFT"
+					"pin_to_sibling_corner"				"PIN_BOTTOMLEFT"
+				}
+				"Warning_Text"
+				{
+					"controlName"						"CExLabel"
+					"fieldName"							"Warning_Text"
+					"xpos"								"5"
+					"ypos"								"0"
+					"zpos"								"0"
+					"wide"								"f45"
+					"tall"								"30"
+					"visible"							"1"
+					"enabled"							"1"
+					"proportionalToParent"				"1"
+					"Use_Proportional_Insets"			"1"
+					"Wrap"								"1"
+					"labelText"							"To ensure that all HUD customizations work propertly, please make sure this HUD folder is called: opusHUD"
+					"font"								"FontBold12"
+					"textAlignment"						"west"
+					"FGColor"							"Gray"
+
+					"pin_to_sibling"					"Warning_Icon"
+					"pin_corner_to_sibling"				"PIN_TOPLEFT"
+					"pin_to_sibling_corner"				"PIN_TOPRIGHT"
+				}
 			}
 		}
 	}

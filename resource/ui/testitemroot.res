@@ -974,7 +974,6 @@
 			"textalignment" "center"
 			"use_proportional_insets" "1"
 			"font"			"FontBold16"
-			"textAlignment"	"west"
 			"dulltext"		"0"
 			"brighttext"	"0"
 			"default"		"1"
@@ -1028,5 +1027,21 @@
 		"Command"			"reloadscheme"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
+	}
+
+	"Tenna"
+	{
+		"ControlName"			"ScalableImagePanel"
+		"fieldName"				"Tenna"
+		"xpos"					"r85"
+		"ypos"					"r118"
+		"zpos"					"25"
+		"wide"					"62"
+		"tall"					"102"
+		"visible"				"1"
+		"enabled"				"1"
+		"image"					"replay/thumbnails/main_menu/tenna"
+		"scaleimage"			"1"
+		"proportionaltoparent"	"1"
 	}
 }
