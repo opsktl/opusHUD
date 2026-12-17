@@ -588,7 +588,7 @@
 			"zpos"			"1"
 			"wide"			"70"
 			"tall"			"26"
-			"fgcolor_override"	"Black"
+			"fgcolor_override"	"245 240 255 255"
 			
 			"pin_to_sibling"		"TourLevelImage"
 			"pin_corner_to_sibling" 	"PIN_CENTER_TOP"
