@@ -560,6 +560,15 @@
 		"enabled"		"1"
 		"image"			"replay/thumbnails/selbyen_pickup"
 	}
+	"TourEagle"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"TourEagle"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/tour_eagle"
+	}
 	"LeaderboardClassScout"
 	{
 		"ControlName"	"ImagePanel"

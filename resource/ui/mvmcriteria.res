@@ -572,7 +572,7 @@
 			"visible"			"1"
 			"enabled"			"1"
 			"mouseinputenabled" 		"0"
-			"image"				"../hud/mvm_tours"
+			"image"				"replay/thumbnails/tour_eagle"
 			"scaleImage"		"1"
 		}
 
