@@ -83,7 +83,6 @@
 			if_mvm
 			{
 				"tall"		"43"
-				"color_ready"	"186 128 255 255"
 			}
 
 			"PanelBG"
@@ -305,8 +304,8 @@
 				{
 					"visible"		"1"
 					"image"			"white"
-					"fillcolor"		"186 128 255 255"
-					"drawcolor"		"186 128 255 255"
+					"fillcolor"		"94 200 72 255"
+					"drawcolor"		"94 200 72 255"
 					"xpos"			"0"
 					"ypos"			"40"
 					"zpos"			"5"
