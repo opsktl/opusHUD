@@ -5,7 +5,7 @@
 	"HudItemEffectMeter"
 	{
 		"xpos"					"c95"
-		"ypos"					"r68"
+		"ypos"					"r47"
 	}
 
 	"ItemEffectIcon"
