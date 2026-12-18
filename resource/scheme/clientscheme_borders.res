@@ -16,20 +16,10 @@ Scheme
 					"color" "58 44 82 255"
 					"offset" "0 0"
 				}
-				"2"
-				{
-					"color" "58 44 82 255"
-					"offset" "0 0"
-				}
 			}
 			Right
 			{
 				"1"
-				{
-					"color" "58 44 82 255"
-					"offset" "0 0"
-				}
-				"2"
 				{
 					"color" "58 44 82 255"
 					"offset" "0 0"
@@ -42,20 +32,10 @@ Scheme
 					"color" "58 44 82 255"
 					"offset" "0 0"
 				}
-				"2"
-				{
-					"color" "58 44 82 255"
-					"offset" "0 0"
-				}
 			}
 			Bottom
 			{
 				"1"
-				{
-					"color" "58 44 82 255"
-					"offset" "0 0"
-				}
-				"2"
 				{
 					"color" "58 44 82 255"
 					"offset" "0 0"

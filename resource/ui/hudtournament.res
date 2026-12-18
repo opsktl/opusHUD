@@ -151,7 +151,7 @@
 				if_mvm
 				{
 					"image"			"hud_connecting"
-					"xpos"			"2"
+					"xpos"			"0"
 					"ypos"			"0"
 					"wide"			"31"
 					"tall"			"31"
