@@ -1,11 +1,64 @@
 "resource/ui/mainmenuoverride.res"
 {
+	"KickbotLink"
+	{
+		"ControlName"			"EditablePanel"
+		"fieldName"				"KickbotLink"
+		"xpos"					"-10"
+		"ypos"					"-5"
+		"zpos"					"1"
+		"wide"					"18"
+		"tall"					"18"
+		"visible"				"1"
+		"bgcolor_override"		"54 54 54 255"
+		"PaintBackgroundType"	"2"
+
+		"pin_to_sibling"		"BGPanel"
+		"pin_corner_to_sibling" "PIN_TOPLEFT"
+		"pin_to_sibling_corner" "PIN_TOPLEFT"
+
+		"KickbotUrl"
+		{
+			"ControlName"			"URLLabel"
+			"fieldName"				"KickbotUrl"
+			"xpos"					"0"
+			"ypos"					"0"
+			"zpos"					"2"
+			"wide"					"f0"
+			"tall"					"f0"
+			"font"					"SmallIcons"
+			"labelText"				""
+			"enabled"				"1"
+			"visible"				"1"
+			"paintBackground"		"0"
+			"textAlignment"			"center"
+			"fgcolor_override"		"HudWhite"
+			"proportionaltoparent"	"1"
+			"urlText"				"https://kickbot.tf"
+		}
+
+		"KickbotLogo"
+		{
+			"ControlName"			"ImagePanel"
+			"fieldName"				"KickbotLogo"
+			"xpos"					"cs-0.5"
+			"ypos"					"cs-0.5"
+			"wide"					"16"
+			"tall"					"16"
+			"proportionaltoparent"	"1"
+			"visible"				"1"
+			"enabled"				"1"
+			"image"					"replay/thumbnails/main_menu/kickbot"
+			"scaleimage"			"1"
+		}
+	}
+
 	"ComfigLink"
 	{
 		"ControlName"			"EditablePanel"
 		"fieldName"				"ComfigLink"
-		"xpos"					"-10"
-		"ypos"					"-5"
+		"xpos"					"0"
+		"ypos"					"5"
 		"zpos"					"1"
 		"wide"					"18"
 		"tall"					"18"
@@ -13,9 +66,9 @@
 		"bgcolor_override"		"ComfigGreen"
 		"PaintBackgroundType"	"2"
 
-		"pin_to_sibling"		"BGPanel"
+		"pin_to_sibling"		"KickbotLink"
 		"pin_corner_to_sibling" "PIN_TOPLEFT"
-		"pin_to_sibling_corner" "PIN_TOPLEFT"
+		"pin_to_sibling_corner" "PIN_BOTTOMLEFT"
 
 		"ComfigUrl"
 		{
@@ -54,60 +107,6 @@
 		}
 	}
 
-	"UncleLink"
-	{
-		"ControlName"			"EditablePanel"
-		"fieldName"				"UncleLink"
-		"xpos"					"0"
-		"ypos"					"5"
-		"zpos"					"1"
-		"wide"					"18"
-		"tall"					"18"
-		"visible"				"1"
-		"bgcolor_override"		"181 64 60 255"
-		"PaintBackgroundType"	"2"
-
-		"pin_to_sibling"		"ComfigLink"
-		"pin_corner_to_sibling" "PIN_TOPLEFT"
-		"pin_to_sibling_corner" "PIN_BOTTOMLEFT"
-
-		"UncleUrl"
-		{
-			"ControlName"			"URLLabel"
-			"fieldName"				"UncleUrl"
-			"xpos"					"0"
-			"ypos"					"0"
-			"zpos"					"2"
-			"wide"					"f0"
-			"tall"					"f0"
-			"font"					"SmallIcons"
-			"labelText"				""
-			"enabled"				"1"
-			"visible"				"1"
-			"paintBackground"		"0"
-			"textAlignment"			"center"
-			"fgcolor_override"		"HudWhite"
-			"proportionaltoparent"	"1"
-			"urlText"				"https://uncletopia.com/servers"
-		}
-
-		"UncleLogo"
-		{
-			"ControlName"			"ImagePanel"
-			"fieldName"				"UncleLogo"
-			"xpos"					"cs-0.53"
-			"ypos"					"cs-0.47"
-			"wide"					"15"
-			"tall"					"15"
-			"proportionaltoparent"	"1"
-			"visible"				"1"
-			"enabled"				"1"
-			"image"					"replay/thumbnails/main_menu/uncletopia"
-			"scaleimage"			"1"
-			"alpha"					"120"
-		}
-	}
-	
 	"PotatoLink"
 	{
 		"ControlName"			"EditablePanel"
@@ -121,7 +120,7 @@
 		"bgcolor_override"		"54 54 54 255"
 		"PaintBackgroundType"	"2"
 
-		"pin_to_sibling"		"UncleLink"
+		"pin_to_sibling"		"ComfigLink"
 		"pin_corner_to_sibling" "PIN_TOPLEFT"
 		"pin_to_sibling_corner" "PIN_BOTTOMLEFT"
 

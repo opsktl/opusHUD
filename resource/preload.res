@@ -587,6 +587,15 @@
 		"enabled"		"1"
 		"image"			"replay/thumbnails/ready_box_check"
 	}
+	"OpusLogo"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"OpusLogo"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/opus_logo"
+	}
 	"QueueLogo"
 	{
 		"ControlName"	"ImagePanel"
