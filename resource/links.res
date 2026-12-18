@@ -35,6 +35,7 @@
 			"fgcolor_override"		"HudWhite"
 			"proportionaltoparent"	"1"
 			"urlText"				"https://kickbot.tf"
+			"tooltiptext"			"kickbot.tf"
 		}
 
 		"KickbotLogo"
@@ -88,6 +89,7 @@
 			"fgcolor_override"		"HudWhite"
 			"proportionaltoparent"	"1"
 			"urlText"				"https://comfig.app/quickplay"
+			"tooltiptext"			"comfig.app quickplay"
 		}
 
 		"ComfigLogo"
@@ -142,6 +144,7 @@
 			"fgcolor_override"		"HudWhite"
 			"proportionaltoparent"	"1"
 			"urlText"				"https://potato.tf/servers"
+			"tooltiptext"			"potato.tf servers"
 		}
 
 		"PotatoLogo"
