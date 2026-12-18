@@ -1305,7 +1305,7 @@
 		"paintbackground"	"0"
 		"sound_depressed"	""
 		"textAlignment"		"east"
-		"sound_released"	"UI/itemcrate_smash_rare.wav"
+		"sound_released"	"ui/item_medal_pickup.wav"
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"TanLight"
 		"depressedFgColor_override"	"TanLight"
