@@ -287,30 +287,9 @@
 
 				if_mvm
 				{
-					"xpos"			"9999"
-					"visible"		"0"
-				}
-			}
-
-			"CardFrame"
-			{
-				"ControlName"	"Panel"
-				"fieldName"		"CardFrame"
-				"xpos"			"9999"
-				"ypos"			"0"
-				"zpos"			"6"
-				"wide"			"50"
-				"tall"			"43"
-				"visible"		"0"
-				"enabled"		"1"
-				"mouseinputenabled"	"0"
-				"paintbackground"	"0"
-				"border"		"OpusCardFrame"
-
-				if_mvm
-				{
-					"xpos"			"0"
+					"xpos"		"0"
 					"visible"		"1"
+					"fillcolor"		"40 28 60 165"
 				}
 			}
 
