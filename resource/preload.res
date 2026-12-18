@@ -578,6 +578,15 @@
 		"enabled"		"1"
 		"image"			"replay/thumbnails/ready_card"
 	}
+	"QueueLogo"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"QueueLogo"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/queue_logo"
+	}
 	"CardRedSoft"
 	{
 		"ControlName"	"ImagePanel"

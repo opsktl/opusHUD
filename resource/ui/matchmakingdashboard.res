@@ -320,7 +320,7 @@
 
 			"QueueLogoButton"
 			{
-				"ControlName"	"Button"
+				"ControlName"	"CExImageButton"
 				"fieldName"		"QueueLogoButton"
 				"xpos"			"0"
 				"ypos"			"1"
@@ -335,15 +335,32 @@
 				"labeltext"		""
 				"font"			"HudFontSmallBold"
 				"textAlignment"	"center"
-				"dulltext"		"0"
-				"brighttext"	"0"
-				"default"		"1"
-				"Command"		"queue_logo_clicked"
 				"proportionaltoparent"	"1"
-				"actionsignallevel"	"3"
-				"button_activation_type"	"1"
+				"button_activation_type"	"0"
 				"paintbackground"	"0"
 				"paintborder"		"0"
+
+				"image_drawcolor"		"122 58 214 255"
+				"image_armedcolor"		"150 95 235 255"
+				"image_depressedcolor"	"255 255 255 255"
+				"image_selectedcolor"	"255 255 255 255"
+
+				"SubImage"
+				{
+					"ControlName"	"ImagePanel"
+					"fieldName"		"SubImage"
+					"xpos"			"cs-0.5"
+					"ypos"			"cs-0.5"
+					"zpos"			"1"
+					"wide"			"30"
+					"tall"			"30"
+					"visible"		"1"
+					"enabled"		"1"
+					"mouseinputenabled"	"0"
+					"scaleImage"	"1"
+					"image"			"replay/thumbnails/queue_logo"
+					"proportionaltoparent"	"1"
+				}
 			}
 
 			"CTFLogoPanel"
@@ -355,7 +372,7 @@
 				"zpos"			"5"
 				"wide"			"o1"
 				"tall"			"f0"
-				"visible"		"1"
+				"visible"		"0"
 				"proportionaltoparent"	"1"
 				"radius"		"10"
 				"velocity"		"100"
