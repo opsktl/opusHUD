@@ -289,7 +289,7 @@
 				{
 					"xpos"		"0"
 					"visible"		"1"
-					"fillcolor"		"40 28 60 102"
+					"fillcolor"		"40 28 60 77"
 				}
 			}
 
