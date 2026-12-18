@@ -19,8 +19,8 @@
 		
 		"skilltreebuttons_kv"
 		{
-			"wide"			"16"
-			"tall"			"16"
+			"wide"			"15"
+			"tall"			"15"
 			"textAlignment"	"center"
 			"font"			"HudFontSmallest"
 			"image"			"pve/upgrade_unowned"
