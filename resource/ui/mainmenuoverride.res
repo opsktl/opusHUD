@@ -1309,6 +1309,7 @@
 		"defaultFgColor_override"	"TanLight"
 		"armedFgColor_override"		"215 190 255 255"
 		"depressedFgColor_override"	"122 58 214 255"
+		"selectedFgColor_override"	"122 58 214 255"
 	}
 
 	"CharacterSetupButton"
