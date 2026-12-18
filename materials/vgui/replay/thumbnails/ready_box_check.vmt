@@ -1,6 +1,6 @@
 "UnlitGeneric"
 {
-	"$baseTexture"		"vgui/replay/thumbnails/ready_card"
+	"$baseTexture"		"vgui/replay/thumbnails/ready_box_check"
 	"$vertexcolor"		"1"
 	"$vertexalpha"		"1"
 	"$nolod"			"1"

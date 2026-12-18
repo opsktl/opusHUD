@@ -83,6 +83,7 @@
 			if_mvm
 			{
 				"tall"		"43"
+				"paintborder"	"0"
 			}
 
 			"PanelBG"
@@ -127,9 +128,9 @@
 				if_mvm
 				{
 					"font"			"FontRegular9"
-					"xpos"			"2"
-					"ypos"			"30"
-					"wide"			"46"
+					"xpos"			"1"
+					"ypos"			"32"
+					"wide"			"48"
 				}
 			}
 
@@ -150,10 +151,10 @@
 				if_mvm
 				{
 					"image"			"hud_connecting"
-					"xpos"			"10"
-					"ypos"			"1"
-					"wide"			"30"
-					"tall"			"30"
+					"xpos"			"2"
+					"ypos"			"0"
+					"wide"			"31"
+					"tall"			"31"
 				}
 
 				if_competitive
@@ -249,8 +250,14 @@
 
 				if_mvm
 				{
-					"xpos"			"9999"
-					"visible"		"0"
+					"image"			"replay/thumbnails/ready_box_empty"
+					"xpos"			"34"
+					"ypos"			"1"
+					"zpos"			"4"
+					"wide"			"15"
+					"tall"			"15"
+					"src_corner_height"	"0"
+					"src_corner_width"	"0"
 				}
 
 				if_competitive
@@ -301,6 +308,9 @@
 				if_mvm
 				{
 					"visible"		"1"
+					"ypos"			"31"
+					"tall"			"12"
+					"fillcolor"		"12 10 16 235"
 				}
 			}
 
@@ -323,14 +333,14 @@
 				if_mvm
 				{
 					"visible"		"1"
-					"image"			"replay/thumbnails/ready_card"
+					"image"			"replay/thumbnails/ready_box_check"
 					"fillcolor"		"0 0 0 0"
 					"drawcolor"		"255 255 255 255"
-					"xpos"			"0"
-					"ypos"			"0"
+					"xpos"			"34"
+					"ypos"			"1"
 					"zpos"			"5"
-					"wide"			"50"
-					"tall"			"43"
+					"wide"			"15"
+					"tall"			"15"
 				}
 
 				if_competitive

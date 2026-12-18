@@ -569,14 +569,23 @@
 		"enabled"		"1"
 		"image"			"replay/thumbnails/tour_eagle"
 	}
-	"ReadyCard"
+	"ReadyBoxEmpty"
 	{
 		"ControlName"	"ImagePanel"
-		"fieldName"		"ReadyCard"
+		"fieldName"		"ReadyBoxEmpty"
 		"xpos"			"9999"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/ready_card"
+		"image"			"replay/thumbnails/ready_box_empty"
+	}
+	"ReadyBoxCheck"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"ReadyBoxCheck"
+		"xpos"			"9999"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"replay/thumbnails/ready_box_check"
 	}
 	"QueueLogo"
 	{
