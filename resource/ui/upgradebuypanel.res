@@ -53,7 +53,7 @@
 		"enabled"		"1"
 		
 		"PaintBackgroundType" "2"
-		"bgcolor_override"	"58 44 82 255"
+		"bgcolor_override"	"97 94 85 255"
 	}
 	
 	"IconBorder"
@@ -150,7 +150,7 @@
 		"enabled"		"1"
 		
 		"PaintBackgroundType" "2"
-		"bgcolor_override"	"78 60 108 255"
+		"bgcolor_override"	"117 114 103 255"
 	}
 	
 	"IncrementButton"

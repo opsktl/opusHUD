@@ -182,7 +182,7 @@
 			"tall"			"47"
 			"visible"		"0"
 			"enabled"		"1"
-			"bgcolor_override"	"186 128 255 255"
+			"bgcolor_override"	"239 128 73 255"
 		}
 
 		"InactiveTabPanel1"
@@ -397,8 +397,6 @@
 			"Command"		"cancel"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
-			"armedBgColor_override"	"122 58 214 255"
-			"depressedBgColor_override"	"92 40 180 255"
 		}
 
 		"CloseButton"
@@ -418,8 +416,6 @@
 			"Command"		"close"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
-			"armedBgColor_override"	"122 58 214 255"
-			"depressedBgColor_override"	"92 40 180 255"
 		}
 
 		"RespecButton"
@@ -437,8 +433,6 @@
 			"Command"		"respec"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
-			"armedBgColor_override"	"122 58 214 255"
-			"depressedBgColor_override"	"92 40 180 255"
 		}
 	}
 
