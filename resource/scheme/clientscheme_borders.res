@@ -6,6 +6,63 @@ Scheme
 	// describes all the border types
 	Borders
 	{
+		OpusCardFrame
+		{
+			"inset" "0 0 0 0"
+			Left
+			{
+				"1"
+				{
+					"color" "58 44 82 255"
+					"offset" "0 0"
+				}
+				"2"
+				{
+					"color" "58 44 82 255"
+					"offset" "0 0"
+				}
+			}
+			Right
+			{
+				"1"
+				{
+					"color" "58 44 82 255"
+					"offset" "0 0"
+				}
+				"2"
+				{
+					"color" "58 44 82 255"
+					"offset" "0 0"
+				}
+			}
+			Top
+			{
+				"1"
+				{
+					"color" "58 44 82 255"
+					"offset" "0 0"
+				}
+				"2"
+				{
+					"color" "58 44 82 255"
+					"offset" "0 0"
+				}
+			}
+			Bottom
+			{
+				"1"
+				{
+					"color" "58 44 82 255"
+					"offset" "0 0"
+				}
+				"2"
+				{
+					"color" "58 44 82 255"
+					"offset" "0 0"
+				}
+			}
+		}
+
 		WhiteBorder
 		{
 			"inset" "0 0 0 0"

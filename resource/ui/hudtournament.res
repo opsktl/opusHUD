@@ -292,6 +292,28 @@
 				}
 			}
 
+			"CardFrame"
+			{
+				"ControlName"	"Panel"
+				"fieldName"		"CardFrame"
+				"xpos"			"9999"
+				"ypos"			"0"
+				"zpos"			"6"
+				"wide"			"f0"
+				"tall"			"f0"
+				"visible"		"0"
+				"enabled"		"1"
+				"mouseinputenabled"	"0"
+				"paintbackground"	"0"
+				"border"		"OpusCardFrame"
+
+				if_mvm
+				{
+					"xpos"			"0"
+					"visible"		"1"
+				}
+			}
+
 			"ReadyBarBG"
 			{
 				"ControlName"	"ImagePanel"
