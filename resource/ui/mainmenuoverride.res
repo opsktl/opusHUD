@@ -1307,8 +1307,8 @@
 		"textAlignment"		"east"
 		"sound_released"	"ui/item_medal_pickup.wav"
 		"defaultFgColor_override"	"TanLight"
-		"armedFgColor_override"		"TanLight"
-		"depressedFgColor_override"	"TanLight"
+		"armedFgColor_override"		"215 190 255 255"
+		"depressedFgColor_override"	"122 58 214 255"
 	}
 
 	"CharacterSetupButton"
