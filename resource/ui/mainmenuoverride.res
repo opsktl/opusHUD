@@ -507,7 +507,9 @@
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"defaultFgColor_override"	"122 58 214 255"
-			"armedFgColor_override"		"150 95 235 255"
+			"armedFgColor_override"		"215 190 255 255"
+			"depressedFgColor_override"	"90 40 170 255"
+			"selectedFgColor_override"	"90 40 170 255"
 		}
 	}
 
